@@ -2,5 +2,10 @@
   "buildCommand": "npm run build",
   "devCommand": "vite",
   "outputDirectory": "dist",
-  "framework": "vite"
+  "framework": "vite",
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 60
+    }
+  }
 }
